@@ -1,74 +1,54 @@
-<div align="center">
-  <h1>Hi there, I'm Mohammed Mahmoud 👋</h1>
-  <h3>Back-End Developer | Software Engineer (NestJS & Node.js)</h3>
-  <p>
-    Building scalable, maintainable server-side architectures and clean RESTful APIs from Gaza, Palestine 🇵🇸
-  </p>
+# Hi, I'm Mohammed Mahmoud 👋
 
-  <p>
-    <a href="https://www.linkedin.com/in/mhmd-mahmoud-9885ba2a9" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-    </a>
-    <a href="mailto:mhmdmahmoud708022@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
-    <a href="https://github.com/mhmdshanab">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-    </a>
-  </p>
-</div>
+**Backend Engineer · Node.js · NestJS · TypeScript · Gaza, Palestine**
+
+[LinkedIn](https://www.linkedin.com/in/mhmd-mahmoud-9885ba2a9/) · [GitHub](https://github.com/mhmdshanab) · [Email](mailto:mhmdmahmoud708022@gmail.com)
 
 ---
 
-### 👨‍💻 About Me
+### 🧑‍💻 About Me
 
-I am a **Software Development graduate** from the **Islamic University of Gaza (IUG)** with a **Very Good (82.46%)** GPA, specializing in **Back-End Engineering** and **System Design**.
+I'm a Backend Software Engineer with a passion for building efficient, scalable, and maintainable systems. Currently working as a Freelance Back-End Developer and Software Engineer at the Islamic University of Gaza (IUG), focusing on clean code and robust APIs.
 
-- 🔭 **Currently focusing on:** Building enterprise-grade back-end systems with **NestJS** and **TypeScript**.
-- 💼 **Experience:** Over 2 years of experience as a **Freelance Back-End Developer** and **Software Engineer at IUG**, delivering scalable APIs, real-time features, and robust database architectures.
-- 🎓 **Academic Highlights:** Strong foundation in *Data Structures & Algorithms*, *Software Design & Architecture*, *Distributed & Cloud Systems*, *Database Engineering*, and *Software Security* (Graduation Project: **97%**).
-- 💡 **Core Philosophy:** Clean code, modular architecture (MVC / DDD), and high-performance database design.
-
----
-
-### 🛠️ Tech Stack & Tools
-
-#### **Back-End & Frameworks**
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-#### **Databases & Real-Time**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
-
-#### **Tools & Architecture**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+- 🔭 Working on real-world backend systems using **Node.js**, **NestJS**, and **TypeScript**
+- 🎓 Software Development graduate from the **Islamic University of Gaza (IUG)**
+- 🌱 Continuously exploring system design, clean architecture, and database engineering
+- 🤝 Open to collaborating on impactful open-source or product projects
+- 💬 Ask me about **Node.js, NestJS, REST APIs, or backend architecture**
 
 ---
 
-### 📜 Certifications & Courses
+### 🛠️ Tech Stack
 
-- **NestJS: The Complete Developer's Guide** — *Udemy (Stephen Grider)*
-- **NodeJS - The Complete Guide (MVC, REST APIs, GraphQL, Deno)** — *Udemy (Maximilian Schwarzmüller)*
+#### Languages & Runtimes
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+
+#### Frameworks & Libraries
+![NestJS](https://img.shields.io/badge/NESTJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/EXPRESS.JS-000000?style=for-the-badge&logo=express&logoColor=white)
+![RxJS](https://img.shields.io/badge/RXJS-B7178C?style=for-the-badge&logo=reactivex&logoColor=white)
+
+#### Databases
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MONGODB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### Tools & Platforms
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+### 📫 Let's Connect
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mhmdshanab&show_icons=true&theme=tokyonight&hide_border=true" alt="Mohammed's GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmdshanab&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
-</div>
+I'm always open to discussing backend engineering, open-source contributions, or new opportunities.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mhmdshanab&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+- 💼 **LinkedIn:** [linkedin.com/in/mhmd-mahmoud-9885ba2a9](https://www.linkedin.com/in/mhmd-mahmoud-9885ba2a9/)
+- 📧 **Email:** mhmdmahmoud708022@gmail.com
+- 🐙 **GitHub:** [github.com/mhmdshanab](https://github.com/mhmdshanab)
