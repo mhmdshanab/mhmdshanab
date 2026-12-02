@@ -2,10 +2,13 @@
 
 **Backend Engineer · Node.js · NestJS · TypeScript · Gaza, Palestine**
 
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhmd-mahmoud-9885ba2a9/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mhmdshanab)
 [![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhmdmahmoud708022@gmail.com)
 
+</div>
 ---
 
 ### 🧑‍💻 About Me
