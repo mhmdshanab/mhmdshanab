@@ -1,6 +1,6 @@
 # Hi, I'm Mohammed Mahmoud 👋
 
-<h3><b>Backend Engineer · Node.js · NestJS · TypeScript · Gaza, Palestine</b></h3>
+<b>Backend Engineer · Node.js · NestJS · TypeScript · Gaza, Palestine</b>
 <div align="center">
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhmd-mahmoud-9885ba2a9/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mhmdshanab)
