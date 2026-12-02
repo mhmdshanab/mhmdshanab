@@ -10,6 +10,9 @@
 
 </div>
 
+---
+
+
 ### 🧑‍💻 About Me
 
 I'm a Backend Software Engineer with a passion for building efficient, scalable, and maintainable systems. Currently working as a Freelance Back-End Developer and Software Engineer at the Islamic University of Gaza (IUG), focusing on clean code and robust APIs.
